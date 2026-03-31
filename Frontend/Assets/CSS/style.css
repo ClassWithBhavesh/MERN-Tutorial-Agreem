@@ -1,0 +1,72 @@
+/* CSS Selectors */
+/* Universal Selector */
+*{
+  background-color: burlywood;
+}
+
+
+/* Element Selector */
+/* header{
+  background-color: black;
+  color: white;
+} */
+
+
+/* grouping select / combinator selector */
+/* h1,p, ul, li{
+  background-color: black;
+  color: white;
+} */
+/* 
+h1{
+  background-color: black;
+  color: white;
+}
+p{
+  background-color: black;
+  color: white;
+} */
+ /* ul{
+  background-color: black;
+  color: white;
+ }
+
+ li{
+  background-color: black;
+  color: white;
+ } */
+
+
+/* Class Selector - denoted by '.'    */
+
+/* .nav-item{
+  background-color: yellow;
+} */
+/* li{
+  background-color: darkcyan;
+} */
+
+
+
+/* Id Selector denoted by - '#'    */
+/* #main-title{
+  background-color: aqua;
+}
+
+#nav-list{
+  background-color: aliceblue;
+} */
+
+
+
+/* Descednant Selectors */
+/* .container p{
+  color: red;
+}
+
+.card p{
+  background-color: brown;
+} */
+
+
+
