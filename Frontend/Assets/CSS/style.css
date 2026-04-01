@@ -70,3 +70,36 @@ p{
 
 
 
+.container span{
+  background-color: green;
+}
+
+
+/* Child Selector - selects direct child or immediate child */
+.card > p {
+  background-color: orange;
+}
+/* 
+.container .special{
+  background-color: black;
+} */
+
+/* .container > .card > .special{
+  background-color: black;
+} */
+
+
+/* Adjacent Selector - immediate next siblings */
+/* .inner-box > span + span{
+  background-color: darkcyan;
+}
+
+.list > li + li{
+  background-color: red;
+} */
+
+/* General Sibling Selector */
+/* .list > li ~ li{
+  background-color: aqua;
+} */
+
