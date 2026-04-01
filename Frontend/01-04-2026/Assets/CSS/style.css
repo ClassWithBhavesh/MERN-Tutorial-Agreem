@@ -1,0 +1,10 @@
+/* bg-properties - 1. bg-color | 2. bg-image | 3. bg-size | 4. bg-repeat | 5. bg-position | 6. bg-attachment */
+
+.parent{
+  width: 1000px;
+  height: 1000px;
+  background-color: blueviolet;
+  background-image: url("https://variety.com/wp-content/uploads/2024/08/GettyImages-2160855156.jpg?w=1000&h=667&crop=1");
+  background-repeat: repeat-y;
+  background-size: 200px;
+}
